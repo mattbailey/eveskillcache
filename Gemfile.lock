@@ -11,14 +11,21 @@ GEM
     em-synchrony (1.0.3)
       eventmachine (>= 1.0.0.beta.1)
     eventmachine (1.0.3)
-    faraday (0.9.0)
-      multipart-post (>= 1.2, < 3)
+    faraday (2.14.1)
+      faraday-net_http (>= 2.0, < 3.5)
+      json
+      logger
+    faraday-net_http (3.4.2)
+      net-http (~> 0.5)
     hiredis (0.5.2)
     hpricot (0.8.6)
+    json (2.18.1)
+    logger (1.7.0)
     memcache-client (1.8.5)
     method_source (0.8.2)
     msgpack (0.5.8)
-    multipart-post (2.0.0)
+    net-http (0.9.1)
+      uri (>= 0.11.1)
     nido (0.0.1)
     ohm (2.0.1)
       msgpack
@@ -35,6 +42,7 @@ GEM
     sucker_punch (1.2.1)
       celluloid (~> 0.15.2)
     timers (1.1.0)
+    uri (1.1.1)
 
 PLATFORMS
   ruby
